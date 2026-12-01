@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.10"
 resolution-markers = [
     "python_full_version >= '3.15'",
@@ -389,7 +389,7 @@ wheels = [
 
 [[package]]
 name = "fastapi-new"
-version = "0.0.7"
+version = "0.0.9"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "rich" },
@@ -397,9 +397,9 @@ dependencies = [
     { name = "typer" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/6f/a9/eecf3d1fa3bb6626b938d2636d3bd85cad422a81e16e24bcf41e38e55598/fastapi_new-0.0.7.tar.gz", hash = "sha256:d0966ec765158afad64468a9cd719721b9671a04adff6ff28fcc3206bfdb79ce", size = 11427, upload-time = "2026-06-19T17:56:23.023Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/81/af/94f3433078e2b244e9e1f225e6cc79b822157171af81bbc0e57682eaa302/fastapi_new-0.0.9.tar.gz", hash = "sha256:8821a29e8184f095d3e359c2a1c0073f9f95753391683806ba366b3aa5c85faf", size = 12058, upload-time = "2026-11-11T10:28:09.177Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ca/91/97041e368745274e2e2c2facb3aec8f291acda8bb1fae71282bb08f63a10/fastapi_new-0.0.7-py3-none-any.whl", hash = "sha256:475e6035a20874b7d877644aef04daa4c2312006af2173fd4929b84809e34cc1", size = 6792, upload-time = "2026-06-19T17:56:22.106Z" },
+    { url = "https://files.pythonhosted.org/packages/24/0c/5b37e1f0de6558712ca880d20887cec1901b74e7eec71af30f472eb7d9e4/fastapi_new-0.0.9-py3-none-any.whl", hash = "sha256:ef9b778ae95e348e19d5da360c155a8032fffb4434e95880921166551791935f", size = 6800, upload-time = "2026-11-11T10:28:08.23Z" },
 ]
 
 [[package]]
